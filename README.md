@@ -32,7 +32,7 @@ Publicado nos anais da **XI Escola Regional de Informática do Espírito Santo (
 O trabalho analisa contratações federais a partir de mais de 4,2 milhões de registros de 2024 e 2025, cruzando dados do SIASG e do PNCP. Após limpeza e padronização, as licitações foram avaliadas pela Razão de Economicidade. A análise identificou concentração de processos com baixa economicidade e uma relação entre publicações retroativas e menor deságio.
 
 - **Ferramentas:** `Python` e `Pandas`.
-- **[Leia o artigo ➡️](https://doi.org/10.5753/eries.2026.34605)** | **[Repositório do projeto](https://github.com/pedropc0627/TCC)**
+- **[Leia o artigo](https://doi.org/10.5753/eries.2026.34605)** | **[Repositório do projeto](https://github.com/pedropc0627/TCC)**
 
 ## Projetos
 
@@ -41,7 +41,7 @@ O trabalho analisa contratações federais a partir de mais de 4,2 milhões de r
 - **O desafio:** processar e limpar os microdados do ENEM de 2018 a 2021, lidando com aproximadamente 11 GB em arquivos CSV, para viabilizar análises descritivas no Power BI.
 - **A solução:** com Python e a documentação oficial do INEP, identifiquei e corrigi incongruências na estrutura original e gerei uma amostra aleatória estatisticamente válida, adequada para consumo no Power BI.
 - **Ferramentas:** `Python`, `Pandas` e `Power BI`.
-- **[Acesse o repositório ➡️](https://github.com/gabrielpessoli/Analise_Pandemia)**
+- **[Acesse o repositório](https://github.com/gabrielpessoli/Analise_Pandemia)**
 
 <div align="center">
   <picture>
